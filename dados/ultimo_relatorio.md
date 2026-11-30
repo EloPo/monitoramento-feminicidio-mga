@@ -1,6 +1,6 @@
-# Coleta de 29 de novembro de 2026
+# Coleta de 30 de novembro de 2026
 
-Notícias analisadas: 7
+Notícias analisadas: 1
 
 ## Casos novos incluídos
 - nenhum
