@@ -1,6 +1,6 @@
-# Coleta de 17 de dezembro de 2026
+# Coleta de 18 de dezembro de 2026
 
-Notícias analisadas: 5
+Notícias analisadas: 3
 
 ## Casos novos incluídos
 - nenhum
