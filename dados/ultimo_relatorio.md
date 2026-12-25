@@ -1,6 +1,6 @@
-# Coleta de 24 de dezembro de 2026
+# Coleta de 25 de dezembro de 2026
 
-Notícias analisadas: 1
+Notícias analisadas: 0
 
 ## Casos novos incluídos
 - nenhum
