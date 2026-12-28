@@ -1,4 +1,4 @@
-# Coleta de 27 de dezembro de 2026
+# Coleta de 28 de dezembro de 2026
 
 Notícias analisadas: 3
 
