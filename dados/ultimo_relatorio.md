@@ -1,6 +1,6 @@
-# Coleta de 31 de dezembro de 2026
+# Coleta de 1 de janeiro de 2027
 
-Notícias analisadas: 2
+Notícias analisadas: 1
 
 ## Casos novos incluídos
 - nenhum
