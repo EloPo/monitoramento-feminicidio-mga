@@ -1,6 +1,6 @@
-# Coleta de 1 de janeiro de 2027
+# Coleta de 2 de janeiro de 2027
 
-Notícias analisadas: 1
+Notícias analisadas: 0
 
 ## Casos novos incluídos
 - nenhum

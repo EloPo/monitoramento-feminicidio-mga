@@ -1,6 +1,6 @@
 // ARQUIVO GERADO PELO atualizar.py a partir de dados/casos.json e dados/fora.json.
 // Não edite aqui: edite os JSON e rode  python atualizar.py --so-gerar
-const UPDATED = "1 de janeiro de 2027";
+const UPDATED = "2 de janeiro de 2027";
 const CASES = [
  {
   "id": "gassi",
